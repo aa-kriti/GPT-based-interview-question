@@ -1,0 +1,32 @@
+[
+  {
+    "question": "How does Python's garbage collection work?"
+  },
+  {
+    "question": "Explain the difference between a list and a tuple in Python."
+  },
+  {
+    "question": "What is a Python generator and why use one over a list?"
+  },
+  {
+    "question": "What are Python context managers and how does the `with` statement use them?"
+  },
+  {
+    "question": "What is the difference between multiprocessing and multithreading in Python?"
+  },
+  {
+    "question": "What is the difference between mutable and immutable data types in Python?"
+  },
+  {
+    "question": "What is the difference between a list comprehension and a generator expression?"
+  },
+  {
+    "question": "How would you optimize a slow Python function?"
+  },
+  {
+    "question": "What's the difference between `==` and `is` when comparing strings?"
+  },
+  {
+    "question": "How does exception handling work with try/except/else/finally?"
+  }
+]
